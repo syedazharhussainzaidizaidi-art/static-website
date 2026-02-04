@@ -1,0 +1,44 @@
+
+*{
+    overflow-x: hidden;
+}
+
+.container1{
+    background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url("./image/hero-section-bg.jpeg");
+    background-size: cover;
+    /* background-color: aqua; */
+    font-family: "Unna", serif;
+    font-weight: 700;
+    font-style: normal;
+
+}
+.hloo h1{
+    font-size: 50px;
+    font-family: "Unna", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+.hloo p{
+    letter-spacing: 6px;
+}
+.sec2{
+    
+    font-family: "Unna", serif;
+    font-weight: 700;
+    font-style: normal;
+    background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url("./image/footer-background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* background-color: aqua; */
+
+}
+.hlooo h1{
+    font-size: 80px;
+    font-family: "Unna", serif;
+    
+    font-style: normal;
+    font-weight: 900px;
+}
+.hloo0 p{
+    letter-spacing: 6px;
+}
